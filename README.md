@@ -1,6 +1,6 @@
 # Does the order of training images matter? Curriculum learning against random order for five-class segmentation
 
-This repository holds one Colab notebook, Image_segmentation.ipynb`, that labels every pixel of an image as background, person, car, chair or clock, and asks whether the order in which training images are shown changes how fast and how well the model learns.
+This repository holds one Colab notebook, 'Image_segmentation.ipynb`, that labels every pixel of an image as background, person, car, chair or clock, and asks whether the order in which training images are shown changes how fast and how well the model learns.
 
 ## The question and the three arms
 
